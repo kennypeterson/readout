@@ -1,0 +1,67 @@
+:root {
+  --bg: #f5f5f7;
+  --card: rgba(255, 255, 255, 0.72);
+  --text: #1d1d1f;
+  --muted: #6e6e73;
+  --line: rgba(0, 0, 0, 0.08);
+  --cpu: #28cd41;
+  --gpu: #af52de;
+  --mem: #ffcc00;
+  --net: #32ade6;
+  --dsk: #ff9500;
+  --link: #0071e3;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161618;
+    --card: rgba(44, 44, 46, 0.72);
+    --text: #f5f5f7;
+    --muted: #a1a1a6;
+    --line: rgba(255, 255, 255, 0.09);
+    --cpu: #30d158;
+    --gpu: #bf5af2;
+    --mem: #ffd60a;
+    --net: #64d2ff;
+    --dsk: #ff9f0a;
+    --link: #4da3ff;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.6 ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+}
+.wrap { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+header { display: flex; align-items: center; gap: 18px; margin-bottom: 12px; }
+header img { width: 72px; height: 72px; }
+header h1 { margin: 0; font-size: 28px; font-weight: 600; letter-spacing: -0.01em; }
+header p { margin: 2px 0 0; color: var(--muted); }
+nav { display: flex; gap: 18px; margin: 18px 0 36px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+nav a { color: var(--muted); text-decoration: none; }
+nav a[aria-current="page"] { color: var(--text); font-weight: 600; }
+.bars { display: flex; gap: 6px; margin: 0 0 32px; }
+.bars span { height: 4px; flex: 1; border-radius: 2px; }
+.bars span:nth-child(1) { background: var(--cpu); }
+.bars span:nth-child(2) { background: var(--gpu); }
+.bars span:nth-child(3) { background: var(--mem); }
+.bars span:nth-child(4) { background: var(--net); }
+.bars span:nth-child(5) { background: var(--dsk); }
+h2 { font-size: 17px; font-weight: 600; margin: 36px 0 10px; }
+h3 { font-size: 15px; font-weight: 600; margin: 22px 0 4px; }
+p, li { margin: 0 0 10px; }
+ul { padding-left: 20px; }
+a { color: var(--link); }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px;
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+}
+.muted { color: var(--muted); }
+footer { margin-top: 56px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }

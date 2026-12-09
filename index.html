@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Readout Support</title>
+  <meta name="description" content="Help and contact for Readout, a small resource monitor for macOS.">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="icon.png" alt="">
+      <div>
+        <h1>Readout</h1>
+        <p>A small resource monitor for macOS</p>
+      </div>
+    </header>
+    <nav>
+      <a href="./" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+    <div class="bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+
+    <p>Readout shows your Mac's CPU, GPU, memory, network and disk activity as live graphs in a small window. Click a graph to see which apps are using that resource most.</p>
+
+    <h2>Get help</h2>
+    <div class="card">
+      <p>Found a problem or have a question? Email us and include your Mac model, macOS version, and Readout version (menu bar icon → About Readout).</p>
+      <p style="margin:0"><a href="mailto:kenny.peterson@me.com?subject=Readout%20support">kenny.peterson@me.com</a></p>
+    </div>
+
+    <h2>Requirements</h2>
+    <p>macOS 15 or later, on an Apple silicon or Intel Mac.</p>
+
+    <h2>Common questions</h2>
+
+    <h3>Where did the window go?</h3>
+    <p>Readout has no Dock icon. Click the chart icon in the menu bar and choose Show Window, or open Readout again from Applications.</p>
+
+    <h3>How do I move or resize the window?</h3>
+    <p>Drag anywhere in the window to move it. Drag any edge or corner to resize; the graphs rearrange to fit.</p>
+
+    <h3>How do I zoom into a graph?</h3>
+    <p>Click it. The list beside it ranks the apps using that resource. Click the graph again or press Esc to go back.</p>
+
+    <h3>Where are the settings?</h3>
+    <p>Right-click the window, or click the menu bar icon: Keep on Top, Launch at Login, Appearance (System, Light, Dark), About and Quit.</p>
+
+    <h3>Why don't I see system processes in the app list?</h3>
+    <p>Apps from the Mac App Store run in Apple's App Sandbox, which only allows Readout to see the apps you run. The graphs themselves always show the whole system.</p>
+
+    <h3>Why is there no app list for Disk and Network?</h3>
+    <p>The App Sandbox doesn't give apps access to per-app disk or network activity, so those views show system-wide totals only.</p>
+
+    <h3>Why don't Readout's memory numbers match Activity Monitor?</h3>
+    <p>The total in the Memory graph uses the same method as Activity Monitor's "Memory Used". Per-app figures use resident memory, which counts shared memory and usually reads somewhat higher.</p>
+
+    <h3>Why is the per-app CPU number higher than the CPU graph?</h3>
+    <p>Per-app CPU is shown as a percentage of one core, like Activity Monitor, so an app using two full cores shows 200%. The CPU graph shows usage across all cores.</p>
+
+    <h3>The GPU graph is missing.</h3>
+    <p>Readout hides the GPU graph when your Mac doesn't report GPU statistics, which can happen in virtual machines.</p>
+
+    <h3>How do I quit?</h3>
+    <p>Menu bar icon → Quit Readout, or press ⌘Q while the window is active.</p>
+
+    <footer>© 2026 Kenny Peterson · <a href="privacy.html">Privacy Policy</a></footer>
+  </div>
+</body>
+</html>
